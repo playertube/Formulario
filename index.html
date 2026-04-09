@@ -1,33 +1,121 @@
-<div style="max-width:400px;margin:0 auto;font-family:Arial, sans-serif;">
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ganhe 1000 Exibições Grátis</title>
 
-  <!-- Caixa de aviso -->
-  <div style="background:#fff3cd;color:#856404;padding:15px;border-radius:8px;border:1px solid #ffeeba;margin-bottom:15px;text-align:center;">
-    <h2 style="margin:0 0 10px;">🎁 Bônus Exclusivo!</h2>
-    <p style="font-size:16px;margin:0;">
-      Para ganhar <strong>1000 exibições de banner grátis</strong>, digite o código:
-    </p>
-    <div style="font-size:28px;font-weight:bold;color:#28a745;margin-top:10px;">
-      112
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 420px;
+      width: 100%;
+      padding: 15px;
+    }
+
+    .bonus-box {
+      background: #fff3cd;
+      color: #856404;
+      padding: 20px;
+      border-radius: 10px;
+      border: 1px solid #ffeeba;
+      text-align: center;
+      margin-bottom: 20px;
+      box-shadow: 0 5px 10px rgba(0,0,0,0.1);
+      animation: fadeIn 1s ease-in-out;
+    }
+
+    .bonus-box h1 {
+      font-size: 22px;
+      margin-bottom: 10px;
+    }
+
+    .codigo {
+      font-size: 32px;
+      font-weight: bold;
+      color: #28a745;
+      margin: 10px 0;
+      animation: pulse 1.5s infinite;
+    }
+
+    .phone {
+      border: 12px solid #222;
+      border-radius: 30px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      background: #000;
+    }
+
+    .top-bar {
+      background: #222;
+      color: #fff;
+      text-align: center;
+      padding: 6px;
+      font-size: 12px;
+    }
+
+    iframe {
+      width: 100%;
+      height: 600px;
+      border: none;
+      background: #fff;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.1); }
+      100% { transform: scale(1); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .footer {
+      text-align: center;
+      font-size: 12px;
+      color: #777;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Aviso principal -->
+    <div class="bonus-box">
+      <h1>🎁 Ganhe 1000 Exibições Grátis!</h1>
+      <p>Ao se cadastrar, utilize o código abaixo no campo <strong>"indicador"</strong>:</p>
+
+      <div class="codigo">112</div>
+
+      <p>Isso garante seu bônus automaticamente 🚀</p>
     </div>
-    <p style="margin-top:10px;font-size:14px;">
-      Insira no campo <strong>"indicador"</strong> ao se cadastrar 👇
-    </p>
+
+    <!-- Simulação de celular -->
+    <div class="phone">
+      <div class="top-bar">Cadastro</div>
+
+      <iframe src="https://ads.forasteyros.org/formulario_cadastro.php?indicador_id=112"></iframe>
+    </div>
+
+    <div class="footer">
+      Página promocional • Aproveite o bônus enquanto disponível
+    </div>
+
   </div>
 
-  <!-- Simulação de celular -->
-  <div style="border:12px solid #333;border-radius:30px;overflow:hidden;box-shadow:0 0 15px rgba(0,0,0,0.3);">
-    
-    <!-- Barra topo fake -->
-    <div style="background:#333;color:#fff;text-align:center;padding:5px;font-size:12px;">
-      Cadastro
-    </div>
-
-    <!-- Iframe -->
-    <iframe 
-      src="https://ads.forasteyros.org/formulario_cadastro.php?indicador_id=112"
-      style="width:100%;height:600px;border:none;">
-    </iframe>
-
-  </div>
-
-</div>
+</body>
+</html>
